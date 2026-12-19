@@ -214,10 +214,16 @@ img { max-width: 100%; height: auto; display: block; }
   box-shadow: var(--shadow); transition: transform .2s;
 }
 .project:hover { transform: translateY(-4px); }
-.banner { height: 210px; }
-.banner svg { width: 100%; height: 100%; display: block; }
-.bullseye { background: linear-gradient(135deg, #fb923c, #f43f5e 55%, #be185d); }
-.netsteam { background: linear-gradient(135deg, #4f46e5, #7c3aed 55%, #db2777); }
+.preview { display: block; background: #1e1b3a; text-decoration: none; }
+.preview-bar { display: flex; align-items: center; gap: .35rem; padding: .55rem .9rem; background: #1e1b3a; }
+.preview-bar i { width: .6rem; height: .6rem; border-radius: 50%; background: #f87171; }
+.preview-bar i:nth-child(2) { background: #fbbf24; }
+.preview-bar i:nth-child(3) { background: #34d399; }
+.preview-bar span {
+  margin-left: .6rem; flex: 1; padding: .1rem .7rem; border-radius: 999px;
+  background: rgb(255 255 255 / .08); color: rgb(255 255 255 / .6); font-size: .75rem;
+}
+.preview img { width: 100%; aspect-ratio: 1000 / 515; object-fit: cover; object-position: top; }
 .project-body { display: flex; flex-direction: column; flex: 1; padding: 1.6rem 1.75rem 1.75rem; }
 .project h3 { font-size: 1.4rem; margin-bottom: .6rem; }
 .project-body > p:not(.links) { color: var(--muted); }

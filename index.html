@@ -169,21 +169,10 @@
 
         <div class="projects">
           <article class="project">
-            <div class="banner bullseye" aria-hidden="true">
-              <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
-                <g transform="translate(250 100)">
-                  <circle r="78" fill="#fff" opacity=".95"/>
-                  <circle r="62" fill="#f43f5e"/>
-                  <circle r="46" fill="#fff"/>
-                  <circle r="30" fill="#f43f5e"/>
-                  <circle r="14" fill="#fbbf24"/>
-                </g>
-                <g stroke="#1e1b4b" stroke-width="4" stroke-linecap="round" fill="none">
-                  <path d="M60 150 L244 104"/>
-                  <path d="M60 150 l-16 -10 M60 150 l-12 14 M76 146 l-16 -10 M76 146 l-12 14"/>
-                </g>
-              </svg>
-            </div>
+            <a class="preview" href="https://www.bullseye-demo.com" target="_blank" rel="noopener" aria-label="Open the Bullseye live site">
+              <span class="preview-bar" aria-hidden="true"><i></i><i></i><i></i><span>bullseye-demo.com</span></span>
+              <img src="img/bullseye.webp" width="1000" height="515" loading="lazy" alt="Bullseye home page: an archery store with the headline “Steady hands start here.”">
+            </a>
             <div class="project-body">
               <h3>Bullseye</h3>
               <p>An online archery store with a 3D arrow-flight simulator built in Three.js. Checkout processes stock, payment and discounts in a single transaction, so orders stay correct even when they arrive at the same time. The site also has two-factor authentication and rate limiting, and about 400 automated tests run in a CI/CD pipeline that deploys to Azure.</p>
@@ -198,21 +187,13 @@
           </article>
 
           <article class="project">
-            <div class="banner netsteam" aria-hidden="true">
-              <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
-                <rect x="70" y="40" width="200" height="120" rx="14" fill="#fff" opacity=".18"/>
-                <rect x="110" y="56" width="200" height="120" rx="14" fill="#fff" opacity=".95"/>
-                <circle cx="210" cy="116" r="30" fill="#7c3aed"/>
-                <path d="M201 100v32l26-16z" fill="#fff"/>
-                <g fill="#fbbf24">
-                  <path d="M300 50l5 10 11 1.6-8 7.8 1.9 11L300 75.2l-9.9 5.2 1.9-11-8-7.8 11-1.6z"/>
-                  <path d="M335 80l3.5 7 7.7 1.1-5.6 5.4 1.3 7.7-6.9-3.6-6.9 3.6 1.3-7.7-5.6-5.4 7.7-1.1z" opacity=".8"/>
-                </g>
-              </svg>
-            </div>
+            <a class="preview" href="https://github.com/W-the-V/NetSteam" target="_blank" rel="noopener" aria-label="Open the NetSteam source on GitHub">
+              <span class="preview-bar" aria-hidden="true"><i></i><i></i><i></i><span>netsteam</span></span>
+              <img src="img/netsteam.webp" width="1000" height="515" loading="lazy" alt="NetSteam game page showing a trailer, game details and a trending carousel">
+            </a>
             <div class="project-body">
               <h3>NetSteam</h3>
-              <p>A review platform where users can watch game trailers and leave reviews. It runs on a full JavaScript stack: React and Redux on the front end, with Node.js, Express and PostgreSQL on the back end.</p>
+              <p>A review site for video game trailers, built in React and Redux with a Node.js, Express and PostgreSQL back end. Users can browse trailers by genre, search by title or genre, and recommend or not recommend each game, with review scores updating live across the site. The site has CSRF protection, rate-limited logins and a strict Content Security Policy, and about 290 automated tests, including accessibility checks and end-to-end browser tests, run in a CI/CD pipeline that deploys to Azure.</p>
               <ul class="tags">
                 <li>React</li><li>Redux</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li>
               </ul>
